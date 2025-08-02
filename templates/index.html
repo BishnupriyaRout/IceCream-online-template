@@ -1,0 +1,130 @@
+{% extends "base.html" %}
+{% block title %}Scoop & Smile!{% endblock title %}
+{% block body %}
+<div class="container-fluid my-4 mb-4">
+    <div id="carouselExampleCaptions" class="carousel slide" data-ride="carousel">
+  <ol class="carousel-indicators">
+    <li data-target="#carouselExampleCaptions" data-slide-to="0" class="active"></li>
+    <li data-target="#carouselExampleCaptions" data-slide-to="1"></li>
+    <li data-target="#carouselExampleCaptions" data-slide-to="2"></li>
+  </ol>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://images.unsplash.com/photo-1501443762994-82bd5dace89a?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8aWNlJTIwY3JlYW18ZW58MHx8MHx8fDA%3D" class="d-block w-100" width="400" height="600" alt="...">
+      <div class="carousel-caption d-none d-md-block" style="color:black; background-color: white; border-radius: 63px;">
+        <h5>Welcome to Scoop & Smile! </h5>
+        <p>Place your order and get it delivered in 5 mins :)</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="https://www.tasteandflavors.com/wp-content/uploads/2019/07/ice-cream-landscape.gif" class="d-block w-100" width="400" height="600" alt="...">
+      <div class="carousel-caption d-none d-md-block" style="color:black; background-color: white; border-radius: 63px;">
+        <h5>Buy 1 Get 2 FREE</h5>
+        <p>Order family pack right now for this offer!!</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="https://cdn.pixabay.com/photo/2017/04/18/15/10/strawberry-ice-cream-2239377_1280.jpg" class="d-block w-100" width="400" height="600" alt="...">
+      <div class="carousel-caption d-none d-md-block" style="color:black; background-color: white; border-radius: 63px;">
+        <h5>Enjoy!!</h5>
+        <p>Everyone has a child inside them</p>
+      </div>
+    </div>
+  </div>
+  <a class="carousel-control-prev" href="#carouselExampleCaptions" role="button" data-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="sr-only">Previous</span>
+  </a>
+  <a class="carousel-control-next" href="#carouselExampleCaptions" role="button" data-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="sr-only">Next</span>
+  </a>
+</div>
+</div>
+
+
+<div class="container2 mx-4">
+
+      <div class="row">
+        <div class="col-md-4">
+          <div class="card mb-4 shadow-sm">
+            <img src="https://t3.ftcdn.net/jpg/05/79/51/86/360_F_579518675_ruIHbFM9DYlg8J6XEZX5jna081uKxxL2.jpg" class="d-block w-100" width="100" height="200" alt="...">
+            <div class="card-body">
+              <p class="card-text">🍨 Taste the Joy — One Scoop at a Time!
+Indulge in creamy, handcrafted flavors made to melt hearts.
+Discover your favorite scoop. Order now and treat yourself to a little happiness today! </p>
+              <div class="d-flex justify-content-between align-items-center">
+                <div class="btn-group">
+                  <button type="button" class="btn btn-sm btn-outline-secondary">
+                    <a href="{% url 'icecream' %}">
+                      Order Now
+                    </a></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary" style="background-color:#b3e0ff; color:white;">Add to cart</button>
+                </div>
+                <small class="text-muted">15 mins</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card mb-4 shadow-sm">
+            <img src="https://www.nicepng.com/png/detail/422-4221708_our-signature-soft-serve-whirled-on-a-crispy.png" class="d-block w-100" width="100" height="200" alt="...">
+            <div class="card-body">
+              <p class="card-text">🍦 Crunch into Happiness — Cone Delights!
+Crispy cones filled with velvety, rich ice cream.
+Perfectly swirled, delightfully crunchy — a treat in every bite!
+Taste it. Love it. Order yours today!</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <div class="btn-group">
+                   <button type="button" class="btn btn-sm btn-outline-secondary">
+                    Order Now
+                   </button>                  
+                  <button type="button" class="btn btn-sm btn-outline-secondary" style="background-color:#b3e0ff; color:white;">Add to cart</button>
+                </div>
+                <small class="text-muted">15 mins</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card mb-4 shadow-sm">
+            <img src="https://static01.nyt.com/images/2015/08/05/multimedia/recipe-lab-ice-cream/recipe-lab-ice-cream-superJumbo.jpg" class="d-block w-100" width="100" height="200" alt="...">
+            <div class="card-body">
+              <p class="card-text">👨‍👩‍👧‍👦 Share the Love — Family Pack Fun!
+A tub full of joy, made for moments that matter.
+Mix & match your family’s favorite flavors in one sweet box!
+Scoop big, smile wide — order your family pack now!</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <div class="btn-group">
+                  <button type="button" class="btn btn-sm btn-outline-secondary">Order Now</button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary" style="background-color:#b3e0ff; color:white;">Add to cart</button>
+                </div>
+                <small class="text-muted">15 mins</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card mb-4 shadow-sm">
+            <img src="https://media.istockphoto.com/id/1520658155/photo/frozen-fruits.jpg?s=612x612&w=0&k=20&c=3IcXvXmiryvdqnItpQLTNpxLl7XUL6uQ3VY61n6e5C0=" class="d-block w-100" width="100" height="200" alt="...">
+            <div class="card-body">
+              <p class="card-text">🍫 Chill on the Go — Stick Ice Cream Magic!
+Silky-smooth ice cream dipped in rich chocolate.
+Grab, unwrap, and enjoy frozen bliss anytime, anywhere.
+Stick with what you love — order your treat today!</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <div class="btn-group">
+                  <button type="button" class="btn btn-sm btn-outline-secondary">Order Now</button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary" style="background-color:#b3e0ff; color:white;">Add to cart</button>
+                </div>
+                <small class="text-muted">15 mins</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+{% endblock body %}
+

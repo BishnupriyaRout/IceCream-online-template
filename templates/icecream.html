@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block title %}Ice cream{% endblock title %}
+{% block body %}
+<div class="container-fluid mb-4">
+    <h1 class="text-center" style="color: #d63384;">Ice Cream Scoops</h1>
+    <img src="https://funcakes.com/content/uploads/2023/06/Ice-cream-recipe-600x450.webp" alt="Ice Cream Flavors" class="img-fluid" style="width: 100%; height: 100vh; object-fit: cover;">
+    <p class="text-center" style="color: #d63384;">🍦 Dive into a world of flavors with our handcrafted ice cream!<br>
+From classic vanilla to exotic mango, we have something for every palate.<br>
+Treat yourself to a scoop of happiness today! 🍨</p>
+    </div>
+<div class="text my-4" style=" color: #d63384; background-color:#ffe6f0; padding: 20px; border-radius: 10px;">
+    <h2 class="text-center" style="color: #d63384;">Order Your Favorite Flavor</h2>
+    <form method="POST" action="/icecream">
+    {% csrf_token %}
+    <div class="form-group mx-4">
+        <label for="flavor">Choose your favorite flavor:</label>
+        <select class="form-control" id="flavor" name="flavor">
+            <option>Vanilla</option>
+            <option>Chocolate</option>
+            <option>Strawberry</option>
+            <option>Mango</option>
+            <option>Mint Chocolate Chip</option>
+            <option>Cookies and Cream</option>
+        </select>
+        <label for="quantity" class="mt-2">Quantity:</label>
+        <input type="number" class="form-control" id="quantity" name='quantity' placeholder="Enter quantity" min="1" max="10">
+        <label for="Email" class="mt-2">Email Address:</label>
+        <input type="email" class="form-control" id="email" name='email' placeholder="Enter email address">
+        <label for="phone" class="mt-2">Phone Number:</label>
+        <input type="text" class="form-control" id="phone" name='phone' placeholder="Enter your phone number">
+        <label for="address" class="mt-2">Delivery Address:</label>
+        <input type="text" class="form-control" id="address" name='address' placeholder="Enter your delivery address">
+        <button type="submit" class="btn btn-primary mt-3">Order Now</button>
+
+    </div>
+</div>
+{% endblock body %}
+
